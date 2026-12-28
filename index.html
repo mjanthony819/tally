@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tally - add up the marks in a course outline</title>
+<meta name="description" content="An agent that reads a course outline, adds up the graded components, and shows what does not add up - with the line it came from.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 25 15 7M13 25 21 7M23 9h5M6 21h20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    <div>
+      <h1>Tally</h1>
+      <p class="tagline">Add up the marks in a course outline, and see what doesn't.</p>
+    </div>
+  </div>
+  <div class="source" id="source-badge" hidden></div>
+</header>
+
+<main>
+  <section class="input-row">
+    <label class="sr-only" for="outline">Course outline</label>
+    <textarea id="outline" rows="9" spellcheck="false" placeholder="Paste a course outline - the grading section is enough."></textarea>
+    <div class="controls">
+      <button id="run" class="primary">Audit the outline</button>
+      <select id="sample-picker" aria-label="Recorded audits"></select>
+      <button id="settings-toggle" class="ghost">Model</button>
+    </div>
+  </section>
+
+  <section id="settings" class="settings" hidden>
+    <p class="hint">Live mode reads the outline with any OpenAI-compatible model. The default is a keyless public endpoint with a bursty free limit; a key makes it reliable. The key stays in this browser.</p>
+    <div class="fields">
+      <label>Endpoint<input id="s-endpoint" type="text" placeholder="https://text.pollinations.ai/openai"></label>
+      <label>Model<input id="s-model" type="text" placeholder="openai"></label>
+      <label>Key (optional)<input id="s-key" type="password" placeholder="sk-..."></label>
+    </div>
+    <div class="fields"><button id="s-save" class="primary small">Save</button><span id="s-status" class="hint"></span></div>
+  </section>
+
+  <section class="result-row">
+    <article id="verdict" class="card verdict" data-state="idle">
+      <div class="verdict-head">
+        <span id="verdict-label" class="verdict-label">Waiting for an outline</span>
+        <span id="verdict-time" class="verdict-time"></span>
+      </div>
+      <div class="total"><span id="total-number">-</span><span class="total-sign">%</span></div>
+      <p id="verdict-line" class="verdict-line"></p>
+      <div class="bar"><div id="bar-fill" class="bar-fill"></div></div>
+      <p class="bar-note">graded weight accounted for</p>
+    </article>
+    <article class="card findings-card">
+      <h2>What does not add up</h2>
+      <div id="findings"><p class="empty">Nothing checked yet.</p></div>
+    </article>
+  </section>
+
+  <section class="card components-card">
+    <h2>Every graded component it found</h2>
+    <table id="components" class="components">
+      <thead><tr><th>Component</th><th>Weight</th><th>Due</th><th>The line it came from</th></tr></thead>
+      <tbody><tr><td colspan="4" class="empty">Nothing yet.</td></tr></tbody>
+    </table>
+  </section>
+
+  <section class="card trace-card">
+    <h2>What the agent did</h2>
+    <ol id="trace" class="trace"><li class="empty">No run yet.</li></ol>
+  </section>
+</main>
+
+<footer class="foot">
+  <p><strong>What this is not.</strong> Tally reads what the outline says; it cannot know what the instructor meant. A component it could not read is reported as unread, never guessed at, and a clean result means the arithmetic and dates held, not that the course is well designed.</p>
+  <p class="fine">Built for VentureForge 2027. AI assistance is disclosed in the README: the code was written with AI coding agents, and the product is itself an agent - the model reads the outline, the code decides what counts as a defect.</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
