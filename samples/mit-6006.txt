@@ -1,0 +1,14 @@
+6.006 Introduction to Algorithms - Spring 2020
+
+Class Meeting Times
+Lectures: 1 hr / session; 2 sessions / week
+Recitations: 1 hr / session; 2 sessions / week
+
+Grading
+Assignments | Percentages
+Quiz 1 | 20%
+Quiz 2 | 15%
+Quiz 3 | 10%
+Final Exam | 35%
+Problem Sets | 18%
+Recitation | 2%
