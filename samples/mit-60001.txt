@@ -1,0 +1,8 @@
+6.0001 Introduction to Computer Science and Programming in Python - Fall 2016
+
+Grading
+ACTIVITIES | PERCENTAGES
+Problem sets | 30%
+Completion of mandatory finger exercises | 10%
+Midterm Quiz | 20%
+Final Quiz | 40%
