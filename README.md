@@ -7,6 +7,13 @@ adds them up and reports what does not hold: weights that miss 100, components w
 the teaching period, the same component listed twice. Every finding names the line in the outline it came from, and a
 line the outline does not contain is itself a finding.
 
+## Links
+
+- Live: https://mjanthony819.github.io/tally/
+- Code: https://github.com/mjanthony819/tally
+- Demo video (1:10, narrated): https://youtu.be/qRAoCEuG9xQ
+- Devpost entry: https://devpost.com/software/tally-3ns27q
+
 ## Why this exists
 
 Every semester a course outline is published with a grading table, and every semester some of them do not add up. A
