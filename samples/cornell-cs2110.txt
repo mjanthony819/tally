@@ -1,0 +1,20 @@
+CS 2110 Object-Oriented Programming and Data Structures - Fall 2025
+
+Grading
+The course staff will compute your grade under two schemes and take the higher of the two.
+
+Scheme A
+Lecture (PollEv): | 4%
+Discussion: | 6%
+Assignments: | 30%
+Lower Prelim Score: | 10%
+Higher Prelim Score: | 20%
+Final Exam: | 30%
+
+Scheme B
+Lecture (PollEv): | 0%
+Discussion: | 0%
+Assignments: | 30%
+Prelim 1 Score: | 20%
+Prelim 2 Score: | 20%
+Final Exam: | 30%
