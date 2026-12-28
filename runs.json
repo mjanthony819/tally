@@ -1,0 +1,256 @@
+[
+  {
+    "label": "MIT 6.006 - Introduction to Algorithms, Spring 2020",
+    "source": "6.006 Introduction to Algorithms - Spring 2020\n\nClass Meeting Times\nLectures: 1 hr / session; 2 sessions / week\nRecitations: 1 hr / session; 2 sessions / week\n\nGrading\nAssignments | Percentages\nQuiz 1 | 20%\nQuiz 2 | 15%\nQuiz 3 | 10%\nFinal Exam | 35%\nProblem Sets | 18%\nRecitation | 2%\n",
+    "total": 100,
+    "clean": true,
+    "components": [
+      {
+        "name": "Quiz 1",
+        "weight": "20%",
+        "due": null,
+        "quote": "Quiz 1 | 20%"
+      },
+      {
+        "name": "Quiz 2",
+        "weight": "15%",
+        "due": null,
+        "quote": "Quiz 2 | 15%"
+      },
+      {
+        "name": "Quiz 3",
+        "weight": "10%",
+        "due": null,
+        "quote": "Quiz 3 | 10%"
+      },
+      {
+        "name": "Final Exam",
+        "weight": "35%",
+        "due": null,
+        "quote": "Final Exam | 35%"
+      },
+      {
+        "name": "Problem Sets",
+        "weight": "18%",
+        "due": null,
+        "quote": "Problem Sets | 18%"
+      },
+      {
+        "name": "Recitation",
+        "weight": "2%",
+        "due": null,
+        "quote": "Recitation | 2%"
+      }
+    ],
+    "findings": [],
+    "trace": [
+      {
+        "kind": "read",
+        "message": "285 characters of a real published outline"
+      },
+      {
+        "kind": "extract",
+        "message": "6 graded component(s) read"
+      },
+      {
+        "kind": "check",
+        "message": "0 defect(s); weights sum to 100%"
+      }
+    ],
+    "seconds": 1,
+    "recorded_at": "29 Dec 2026, 2:59:26 am IST",
+    "model": "openai"
+  },
+  {
+    "label": "MIT 18.06 - Linear Algebra, Spring 2010",
+    "source": "18.06 Linear Algebra - Spring 2010\n\nGrading\nACTIVITIES | PERCENTAGES\nProblem sets | 15%\nThree one-hour exams | 45%\nFinal exam | 40%\n",
+    "total": 100,
+    "clean": true,
+    "components": [
+      {
+        "name": "Problem sets",
+        "weight": "15%",
+        "due": null,
+        "quote": "Problem sets | 15%"
+      },
+      {
+        "name": "Three one-hour exams",
+        "weight": "45%",
+        "due": null,
+        "quote": "Three one-hour exams | 45%"
+      },
+      {
+        "name": "Final exam",
+        "weight": "40%",
+        "due": null,
+        "quote": "Final exam | 40%"
+      }
+    ],
+    "findings": [],
+    "trace": [
+      {
+        "kind": "read",
+        "message": "132 characters of a real published outline"
+      },
+      {
+        "kind": "extract",
+        "message": "3 graded component(s) read"
+      },
+      {
+        "kind": "check",
+        "message": "0 defect(s); weights sum to 100%"
+      }
+    ],
+    "seconds": 1,
+    "recorded_at": "29 Dec 2026, 2:59:31 am IST",
+    "model": "openai"
+  },
+  {
+    "label": "MIT 6.0001 - Introduction to CS and Programming in Python, Fall 2016",
+    "source": "6.0001 Introduction to Computer Science and Programming in Python - Fall 2016\n\nGrading\nACTIVITIES | PERCENTAGES\nProblem sets | 30%\nCompletion of mandatory finger exercises | 10%\nMidterm Quiz | 20%\nFinal Quiz | 40%\n",
+    "total": 100,
+    "clean": true,
+    "components": [
+      {
+        "name": "Problem sets",
+        "weight": "30%",
+        "due": null,
+        "quote": "Problem sets | 30%"
+      },
+      {
+        "name": "Completion of mandatory finger exercises",
+        "weight": "10%",
+        "due": null,
+        "quote": "Completion of mandatory finger exercises | 10%"
+      },
+      {
+        "name": "Midterm Quiz",
+        "weight": "20%",
+        "due": null,
+        "quote": "Midterm Quiz | 20%"
+      },
+      {
+        "name": "Final Quiz",
+        "weight": "40%",
+        "due": null,
+        "quote": "Final Quiz | 40%"
+      }
+    ],
+    "findings": [],
+    "trace": [
+      {
+        "kind": "read",
+        "message": "214 characters of a real published outline"
+      },
+      {
+        "kind": "extract",
+        "message": "4 graded component(s) read"
+      },
+      {
+        "kind": "check",
+        "message": "0 defect(s); weights sum to 100%"
+      }
+    ],
+    "seconds": 0,
+    "recorded_at": "29 Dec 2026, 2:59:31 am IST",
+    "model": "openai"
+  },
+  {
+    "label": "Cornell CS 2110 - two grading schemes side by side",
+    "source": "CS 2110 Object-Oriented Programming and Data Structures - Fall 2025\n\nGrading\nThe course staff will compute your grade under two schemes and take the higher of the two.\n\nScheme A\nLecture (PollEv): | 4%\nDiscussion: | 6%\nAssignments: | 30%\nLower Prelim Score: | 10%\nHigher Prelim Score: | 20%\nFinal Exam: | 30%\n\nScheme B\nLecture (PollEv): | 0%\nDiscussion: | 0%\nAssignments: | 30%\nPrelim 1 Score: | 20%\nPrelim 2 Score: | 20%\nFinal Exam: | 30%\n",
+    "total": 140,
+    "clean": false,
+    "components": [
+      {
+        "name": "Lecture (PollEv)",
+        "weight": "4%",
+        "due": null,
+        "scheme": "Scheme A",
+        "quote": "Lecture (PollEv): | 4%"
+      },
+      {
+        "name": "Discussion",
+        "weight": "6%",
+        "due": null,
+        "scheme": "Scheme A",
+        "quote": "Discussion: | 6%"
+      },
+      {
+        "name": "Assignments",
+        "weight": "30%",
+        "due": null,
+        "scheme": null,
+        "quote": "Assignments: | 30%"
+      },
+      {
+        "name": "Lower Prelim Score",
+        "weight": "10%",
+        "due": null,
+        "scheme": "Scheme A",
+        "quote": "Lower Prelim Score: | 10%"
+      },
+      {
+        "name": "Higher Prelim Score",
+        "weight": "20%",
+        "due": null,
+        "scheme": "Scheme A",
+        "quote": "Higher Prelim Score: | 20%"
+      },
+      {
+        "name": "Final Exam",
+        "weight": "30%",
+        "due": null,
+        "scheme": null,
+        "quote": "Final Exam: | 30%"
+      },
+      {
+        "name": "Prelim 1 Score",
+        "weight": "20%",
+        "due": null,
+        "scheme": "Scheme B",
+        "quote": "Prelim 1 Score: | 20%"
+      },
+      {
+        "name": "Prelim 2 Score",
+        "weight": "20%",
+        "due": null,
+        "scheme": "Scheme B",
+        "quote": "Prelim 2 Score: | 20%"
+      }
+    ],
+    "findings": [
+      {
+        "kind": "weights_do_not_sum",
+        "message": "The graded components add up to 140%, not 100%.",
+        "detail": "Lecture (PollEv) 4% + Discussion 6% + Assignments 30% + Lower Prelim Score 10% + Higher Prelim Score 20% + Final Exam 30% + Prelim 1 Score 20% + Prelim 2 Score 20% = 140%",
+        "quotes": [
+          "Lecture (PollEv): | 4%",
+          "Discussion: | 6%",
+          "Assignments: | 30%",
+          "Lower Prelim Score: | 10%",
+          "Higher Prelim Score: | 20%",
+          "Final Exam: | 30%",
+          "Prelim 1 Score: | 20%",
+          "Prelim 2 Score: | 20%"
+        ]
+      }
+    ],
+    "trace": [
+      {
+        "kind": "read",
+        "message": "439 characters of a real published outline"
+      },
+      {
+        "kind": "extract",
+        "message": "8 graded component(s) read"
+      },
+      {
+        "kind": "check",
+        "message": "1 defect(s); weights sum to 140%"
+      }
+    ],
+    "seconds": 1,
+    "recorded_at": "29 Dec 2026, 3:03:39 am IST",
+    "model": "openai"
+  }
+]
