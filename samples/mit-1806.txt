@@ -1,0 +1,7 @@
+18.06 Linear Algebra - Spring 2010
+
+Grading
+ACTIVITIES | PERCENTAGES
+Problem sets | 15%
+Three one-hour exams | 45%
+Final exam | 40%
